@@ -341,3 +341,32 @@ select option {
     background: #222;
     color: white;
 }
+
+@media screen and (max-width: 600px) {
+    .chat__input {
+        width: 100%;
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .chat__input textarea {
+        flex: 1;
+        min-width: 0;
+        width: 100%;
+        max-width: none;
+        font-size: 16px;
+    }
+
+    .chat__input select {
+        transform: none;
+        padding: 10px 5px;
+        max-width: 100px;
+        font-size: 12px;
+    }
+
+    .chat__input button {
+        width: auto;
+        padding: 10px 12px;
+        flex-shrink: 0;
+    }
+}
