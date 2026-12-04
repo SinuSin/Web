@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite --host",
     "server": "node --watch --env-file=.env server.js",
-    "build": "vite build"
+    "build": "vite build public"
   },
   "keywords": [],
   "author": "",
