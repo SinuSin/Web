@@ -1,18 +1,19 @@
+
 {
-  "name": "website",
+  "name": "artificial-lab",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Artificial Lab AI Chat Website",
+  "main": "server.js",
   "scripts": {
     "dev": "vite --host",
+    "start": "node server.js",
     "server": "node --watch --env-file=.env server.js",
-    "build": "vite build public"
+    "build": "vite build"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  
   "dependencies": {
     "dompurify": "^3.5.1",
     "express": "^5.3.0",
